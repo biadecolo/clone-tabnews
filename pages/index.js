@@ -1,5 +1,5 @@
 function Home(){
-    return <h1>Carol essa aula eh muito foda olha </h1>
+    return <h1>Carol olha que massa estou aqui dentro do computador</h1>
 }
 
 export default Home;
